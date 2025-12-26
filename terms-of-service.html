@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Registro Interior</title>
+    <style>
+        :root {
+            --primary: #008080;
+            --bg: #ffffff;
+            --text: #333333;
+            --text-light: #666666;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #1a1a1a;
+                --text: #e0e0e0;
+                --text-light: #a0a0a0;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+            padding: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-size: 1.8rem;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        p, li {
+            margin-bottom: 12px;
+            color: var(--text);
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        .lang-toggle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .lang-btn {
+            padding: 8px 16px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        .content {
+            display: none;
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        .last-updated {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+        }
+
+        a {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="lang-toggle">
+        <button class="lang-btn active" onclick="showLang('en')">English</button>
+        <button class="lang-btn" onclick="showLang('pt')">Português</button>
+    </div>
+
+    <!-- English Content -->
+    <div id="en" class="content active">
+        <h1>Terms of Service</h1>
+        <p class="last-updated">Last updated: December 2024</p>
+
+        <p>Welcome to Registro Interior. By downloading, installing, or using our application, you agree to be bound by these Terms of Service.</p>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By accessing or using Registro Interior, you acknowledge that you have read, understood, and agree to be bound by these Terms. If you do not agree, please do not use the application.</p>
+
+        <h2>2. Description of Service</h2>
+        <p>Registro Interior is an emotional journaling application that allows you to:</p>
+        <ul>
+            <li>Record your emotional experiences and thoughts</li>
+            <li>Track emotional patterns over time</li>
+            <li>Export your journal entries</li>
+            <li>Customize emotions and physical sensations</li>
+        </ul>
+
+        <h2>3. User Responsibilities</h2>
+        <p>You are responsible for:</p>
+        <ul>
+            <li>Maintaining the security of your device and app access</li>
+            <li>Backing up your data regularly</li>
+            <li>Using the app in accordance with applicable laws</li>
+            <li>Any content you create within the application</li>
+        </ul>
+
+        <h2>4. Intellectual Property</h2>
+        <p>The application, including its design, code, graphics, and content (excluding user-generated content), is owned by us and protected by intellectual property laws. You may not copy, modify, distribute, or reverse engineer any part of the application.</p>
+
+        <h2>5. User Content</h2>
+        <p>You retain ownership of all content you create within the app (journal entries, custom emotions, etc.). This content is stored locally on your device and is your responsibility to maintain and backup.</p>
+
+        <h2>6. Premium Features and Purchases</h2>
+        <ul>
+            <li>Some features may require a one-time purchase</li>
+            <li>All purchases are processed through Google Play</li>
+            <li>Refunds are subject to Google Play's refund policy</li>
+            <li>Premium status removes advertisements from the app</li>
+        </ul>
+
+        <h2>7. Advertisements</h2>
+        <p>The free version of the app displays advertisements provided by Google AdMob. These ads help support the development of the application.</p>
+
+        <h2>8. Disclaimer of Warranties</h2>
+        <p>The application is provided "as is" without warranties of any kind. We do not guarantee that the app will be error-free or uninterrupted. This app is not a substitute for professional mental health care.</p>
+
+        <h2>9. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by law, we shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including but not limited to loss of data, arising from your use of the application.</p>
+
+        <h2>10. Data Loss</h2>
+        <p>We are not responsible for any loss of data. Users are encouraged to regularly export and backup their data using the app's export feature.</p>
+
+        <h2>11. Modifications to Service</h2>
+        <p>We reserve the right to modify, suspend, or discontinue the application at any time without prior notice.</p>
+
+        <h2>12. Changes to Terms</h2>
+        <p>We may update these Terms from time to time. Continued use of the app after changes constitutes acceptance of the new Terms.</p>
+
+        <h2>13. Governing Law</h2>
+        <p>These Terms shall be governed by and construed in accordance with the laws of Brazil.</p>
+
+        <h2>14. Contact</h2>
+        <p>For questions about these Terms, please contact us at:</p>
+        <p><a href="mailto:janderson@janderlabs.com">janderson@janderlabs.com</a></p>
+    </div>
+
+    <!-- Portuguese Content -->
+    <div id="pt" class="content">
+        <h1>Termos de Serviço</h1>
+        <p class="last-updated">Última atualização: Dezembro de 2024</p>
+
+        <p>Bem-vindo ao Registro Interior. Ao baixar, instalar ou usar nosso aplicativo, você concorda em ficar vinculado a estes Termos de Serviço.</p>
+
+        <h2>1. Aceitação dos Termos</h2>
+        <p>Ao acessar ou usar o Registro Interior, você reconhece que leu, entendeu e concorda em ficar vinculado a estes Termos. Se você não concordar, por favor, não use o aplicativo.</p>
+
+        <h2>2. Descrição do Serviço</h2>
+        <p>O Registro Interior é um aplicativo de diário emocional que permite:</p>
+        <ul>
+            <li>Registrar suas experiências emocionais e pensamentos</li>
+            <li>Acompanhar padrões emocionais ao longo do tempo</li>
+            <li>Exportar suas entradas do diário</li>
+            <li>Personalizar emoções e sensações físicas</li>
+        </ul>
+
+        <h2>3. Responsabilidades do Usuário</h2>
+        <p>Você é responsável por:</p>
+        <ul>
+            <li>Manter a segurança do seu dispositivo e acesso ao aplicativo</li>
+            <li>Fazer backup regular dos seus dados</li>
+            <li>Usar o aplicativo de acordo com as leis aplicáveis</li>
+            <li>Qualquer conteúdo que você criar dentro do aplicativo</li>
+        </ul>
+
+        <h2>4. Propriedade Intelectual</h2>
+        <p>O aplicativo, incluindo seu design, código, gráficos e conteúdo (excluindo conteúdo gerado pelo usuário), é de nossa propriedade e protegido por leis de propriedade intelectual. Você não pode copiar, modificar, distribuir ou fazer engenharia reversa de qualquer parte do aplicativo.</p>
+
+        <h2>5. Conteúdo do Usuário</h2>
+        <p>Você mantém a propriedade de todo o conteúdo que criar no aplicativo (entradas do diário, emoções personalizadas, etc.). Este conteúdo é armazenado localmente no seu dispositivo e é sua responsabilidade manter e fazer backup.</p>
+
+        <h2>6. Recursos Premium e Compras</h2>
+        <ul>
+            <li>Alguns recursos podem exigir uma compra única</li>
+            <li>Todas as compras são processadas através do Google Play</li>
+            <li>Reembolsos estão sujeitos à política de reembolso do Google Play</li>
+            <li>O status premium remove anúncios do aplicativo</li>
+        </ul>
+
+        <h2>7. Anúncios</h2>
+        <p>A versão gratuita do aplicativo exibe anúncios fornecidos pelo Google AdMob. Esses anúncios ajudam a apoiar o desenvolvimento do aplicativo.</p>
+
+        <h2>8. Isenção de Garantias</h2>
+        <p>O aplicativo é fornecido "como está", sem garantias de qualquer tipo. Não garantimos que o aplicativo será livre de erros ou ininterrupto. Este aplicativo não substitui o cuidado profissional de saúde mental.</p>
+
+        <h2>9. Limitação de Responsabilidade</h2>
+        <p>Na extensão máxima permitida por lei, não seremos responsáveis por quaisquer danos indiretos, incidentais, especiais, consequenciais ou punitivos, incluindo, mas não se limitando à perda de dados, decorrentes do uso do aplicativo.</p>
+
+        <h2>10. Perda de Dados</h2>
+        <p>Não somos responsáveis por qualquer perda de dados. Os usuários são encorajados a exportar e fazer backup regularmente de seus dados usando o recurso de exportação do aplicativo.</p>
+
+        <h2>11. Modificações no Serviço</h2>
+        <p>Reservamo-nos o direito de modificar, suspender ou descontinuar o aplicativo a qualquer momento sem aviso prévio.</p>
+
+        <h2>12. Alterações nos Termos</h2>
+        <p>Podemos atualizar estes Termos de tempos em tempos. O uso continuado do aplicativo após as alterações constitui aceitação dos novos Termos.</p>
+
+        <h2>13. Lei Aplicável</h2>
+        <p>Estes Termos serão regidos e interpretados de acordo com as leis do Brasil.</p>
+
+        <h2>14. Contato</h2>
+        <p>Para dúvidas sobre estes Termos, entre em contato conosco em:</p>
+        <p><a href="mailto:janderson@janderlabs.com">janderson@janderlabs.com</a></p>
+    </div>
+
+    <script>
+        function showLang(lang) {
+            document.querySelectorAll('.content').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById(lang).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+</html>
